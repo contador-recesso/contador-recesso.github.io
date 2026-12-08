@@ -26,6 +26,19 @@ O arquivo `.nojekyll` já está incluído — mantenha-o.
 - **Horas por dia** do contador de jornada: valor padrão `8.5`.
 - **Intervalo do ciclo dia/noite**: `15` segundos (`cicloTema`).
 
+## Eventos da reta final (08 a 18/12/2026)
+Um evento por dia, de "faltam 10" até "é hoje", num bloco **independente do contador**: `<style id="ev-estilo">` +
+`<script id="ev-script">` no fim do template (antes de `</body>`, dentro do JSON do `__bundler/template`, com aspas
+escapadas e `</` como `</`). Mostra um botão "Evento do dia" no canto superior esquerdo (ponto vermelho até
+abrir), um efeito na cena que se repete (avião com faixa, caranguejo, balões, picolé, Zzz, notas, bolas de bingo,
+envelopes, presentes de paraquedas, confete) e, ao clicar, um cartão com a brincadeira do dia e o calendário das 11
+portas (dias passados reabrem, futuros ficam trancados). Fora de 08–18/12 nada aparece antes; depois do dia 18 o botão
+vira "Reviva os 11 dias".
+- Dia = data de Brasília (UTC-3). O que o visitante faz fica no `localStorage`, chave `recesso-eventos`.
+- **Prévia de qualquer dia:** `index.html?dia=2026-12-14&abrir=1` (com `dia`, o botão do dia 18 já vem liberado).
+- Textos e brincadeiras ficam no array `EVENTOS` do `ev-script`; edite por busca-e-substituição como o resto.
+- Respeita "reduzir movimento" do sistema (sem efeitos de cena).
+
 Feriados considerados no contador de horas úteis: nacionais + Paraná (19/12) + Curitiba (08/09 e Corpus Christi),
 mais os móveis calculados pela Páscoa. Para adicionar um feriado, inclua a string `'MM-DD'` na lista de `fixos`.
 
