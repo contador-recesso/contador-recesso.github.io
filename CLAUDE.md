@@ -21,7 +21,7 @@ O arquivo `.nojekyll` já está incluído — mantenha-o.
 ## Edições comuns (busca-e-substituição literal em index.html)
 - **Data/hora alvo**: trocar todas as ocorrências de `2026-12-18T17:25:00-03:00` pela nova data ISO com fuso `-03:00`.
 - **Texto da data no subtítulo**: `17h25 de 18 de dezembro`.
-- **Anúncio de entrada**: overlay com selo "OFICIAL" (estado `anuncio`/`selo`, método `fecharAnuncio`); fecha sozinho em 4,3 s ou no clique.
+- **Anúncio de entrada**: removido em 08/12/2026, a pedido do usuário (o bloco do template foi apagado; sobrou só a lógica `anuncio`/`fecharAnuncio`, inativa). Não recriar.
 - **Título**: `Recesso de<br />fim de ano 2026` (aparece como `Recesso de<br/>fim de ano 2026` após compilação — busque por `fim de ano`).
 - **Horas por dia** do contador de jornada: valor padrão `8.5`.
 - **Intervalo do ciclo dia/noite**: `15` segundos (`cicloTema`).
