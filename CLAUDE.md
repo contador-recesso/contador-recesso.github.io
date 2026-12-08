@@ -29,8 +29,10 @@ O arquivo `.nojekyll` já está incluído — mantenha-o.
 ## Eventos da reta final (08 a 18/12/2026)
 Um evento por dia, de "faltam 10" até "é hoje", num bloco **independente do contador**: `<style id="ev-estilo">` +
 `<script id="ev-script">` no fim do template (antes de `</body>`, dentro do JSON do `__bundler/template`, com aspas
-escapadas e `</` como `</`). Mostra um botão "Evento do dia" no canto superior esquerdo (ponto vermelho até
-abrir), um efeito na cena que se repete (avião com faixa, caranguejo, balões, picolé, Zzz, notas, bolas de bingo,
+escapadas e toda barra de fechamento `</` escrita com o escape JSON de "/", u002F). Mostra um botão dourado grande
+"Evento do dia" (selo NOVO e cutucada até abrir): no computador, no meio da página, na mesma linha da frase abaixo do
+contador (o script acha essa linha a partir do rótulo "dias úteis"; se não achar, o botão fica fixo no canto superior
+esquerdo); no celular (≤ 640 px), fixo no rodapé da tela. Mostra também um efeito na cena que se repete (avião com faixa, caranguejo, balões, picolé, Zzz, notas, bolas de bingo,
 envelopes, presentes de paraquedas, confete) e, ao clicar, um cartão com a brincadeira do dia e o calendário das 11
 portas (dias passados reabrem, futuros ficam trancados). Fora de 08–18/12 nada aparece antes; depois do dia 18 o botão
 vira "Reviva os 11 dias".
