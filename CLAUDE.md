@@ -30,7 +30,8 @@ O arquivo `.nojekyll` já está incluído — mantenha-o.
 Um evento por dia, de "faltam 10" até "é hoje", num bloco **independente do contador**: `<style id="ev-estilo">` +
 `<script id="ev-script">` no fim do template (antes de `</body>`, dentro do JSON do `__bundler/template`, com aspas
 escapadas e toda barra de fechamento `</` escrita com o escape JSON de "/", u002F). Mostra um botão dourado grande
-"Evento do dia" (selo NOVO e cutucada até abrir): no computador, no meio da página, na mesma linha da frase abaixo do
+"Evento do dia". **Enquanto o evento do dia não foi aberto**, ele flutua fixo no centro da tela, com selo NOVO
+(classe `ev-flutua`). Depois de aberto: no computador, no meio da página, na mesma linha da frase abaixo do
 contador (o script acha essa linha a partir do rótulo "dias úteis"; se não achar, o botão fica fixo no canto superior
 esquerdo); no celular (≤ 640 px), fixo no rodapé da tela. Mostra também um efeito na cena que se repete (avião com faixa, caranguejo, balões, picolé, Zzz, notas, bolas de bingo,
 envelopes, presentes de paraquedas, confete) e, ao clicar, um cartão com a brincadeira do dia e o calendário das 11
